@@ -1,0 +1,11 @@
+# diagnostics
+freeze_test.py
+musescore/close-tests/
+# conducted takes
+*.tempo.json
+# made by install.ps1
+.venv/
+.uv/
+fluidsynth/
+config.json
+__pycache__/
